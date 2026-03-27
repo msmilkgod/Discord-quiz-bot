@@ -13,8 +13,8 @@ const {
 const TOKEN = process.env.TOKEN;
 
 // 🆔 Replace these
-const CLIENT_ID = 'YOUR_CLIENT_ID';
-const GUILD_ID = 'YOUR_GUILD_ID';
+const CLIENT_ID = '1486880470317666495';
+const GUILD_ID = '994401438878945380';
 
 const client = new Client({ intents: [GatewayIntentBits.Guilds] });
 
